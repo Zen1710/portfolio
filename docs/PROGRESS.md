@@ -32,6 +32,11 @@ Log pengembangan portfolio v2. Entri terbaru di atas. Bagian **Status** dan **La
 
 ## Log
 
+### 2026-11-16: Sertifikat Dicoding Kiro
+
+- Tambah sertifikat "Spec-Driven Development dengan Kiro" (Dicoding Indonesia, Nov 2026) di `content/experience.ts`, sinkron dengan CV.
+- `static/cv.pdf` dibuat ulang dari CV ATS (`?nophone`). `pnpm check` 0 error.
+
 ### 2026-11-09: Headline jadi sapaan
 
 - Headline di panel kiri diganti jadi "Hi, welcome to my corner of the internet."

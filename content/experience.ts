@@ -50,6 +50,15 @@ export const experience: Experience[] = [
     stack: ["python", "ultralytics"],
   },
   {
+    title: "Spec-Driven Development dengan Kiro",
+    org: "Dicoding Indonesia",
+    kind: "course",
+    start: "2026-11",
+    end: "2026-11",
+    summary:
+      "Applied the Spec-Driven Development cycle with Kiro, from requirements and design specs to step-by-step task implementation, plus best practices for keeping AI-assisted code consistent and reviewed.",
+  },
+  {
     title: "Front-End, Back-End, and Full-Stack Development",
     org: "Mimo",
     kind: "course",
