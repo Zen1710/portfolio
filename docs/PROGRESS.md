@@ -32,6 +32,12 @@ Log pengembangan portfolio v2. Entri terbaru di atas. Bagian **Status** dan **La
 
 ## Log
 
+### 2026-11-27: Project Rhodes Hub
+
+- Entri baru `content/projects/rhodes-hub.md` (Published): tool file lokal SvelteKit + Python (Remove vocal MDX-Net), repo `Zen1710/rhodes-hub` yang baru dijadikan public. Tanpa demo karena aplikasinya lokal.
+- Cover `static/projects/rhodes-hub.png` 1440×900: halaman Remove vocal dengan dua stem, dari dev server Rhodes Hub.
+- Chip `ffmpeg` tampil sebagai teks biasa (tidak ada di `src/lib/server/tech.ts`). Test 9/9, `pnpm check` dan build lolos; dicek di preview: beranda (urutan kedua, setelah Portfolio) dan halaman detail.
+
 ### 2026-11-16: Sertifikat Dicoding Kiro
 
 - Tambah sertifikat "Spec-Driven Development dengan Kiro" (Dicoding Indonesia, Nov 2026) di `content/experience.ts`, sinkron dengan CV.
