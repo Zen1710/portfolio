@@ -32,6 +32,10 @@ Log pengembangan portfolio v2. Entri terbaru di atas. Bagian **Status** dan **La
 
 ## Log
 
+### 2026-11-28: Rhodes Hub tayang
+
+- `develop` di-merge fast-forward ke `main` (`6b8105c`) dan di-push. Workers Builds deploy dalam ±90 detik; `/projects/rhodes-hub` live 200, beranda menampilkan Rhodes Hub dan sertifikat Kiro.
+
 ### 2026-11-27: Project Rhodes Hub
 
 - Entri baru `content/projects/rhodes-hub.md` (Published): tool file lokal SvelteKit + Python (Remove vocal MDX-Net), repo `Zen1710/rhodes-hub` yang baru dijadikan public. Tanpa demo karena aplikasinya lokal.
